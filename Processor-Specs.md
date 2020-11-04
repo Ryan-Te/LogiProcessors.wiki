@@ -21,6 +21,13 @@ Clock: Does a processer clock cycle whenever this peg's state changes
 3. Flags Register  
 4. Program Counter
 5. 16 Byte Internal Memory
-
+  
+## Flags  
+1. Carry  
+2. Zero  
+3. Signed Overflow  
+4. Signed Zero  
+5. Signed Negative  
+  
 ## Other Specs:  
 * Up to 256 lines of code

@@ -1,4 +1,4 @@
-# This is some info about the processers in this mod  
+# This is some info about the processors in this mod  
   
 # IO Ports:  
 This mod has different types of CPUs, each with a different amount of IO ports  
@@ -9,8 +9,8 @@ CPUs with less than 8 bits use the lower order bits
 CPUs with more than 1 port distinguish the ports by a number (NOTE: all ports use numbers, putting in no number uses port 0)  
   
 ## Extra pegs:  
-Reset Processer / Update Code: Turning this peg on will update the code the processer is running, then wipe all internal memory.  
-Update Code Location: Sets the new location to get code from to the file you set using `setCodeLoc` and then does what `Reset Processer / Update Code` does.  
+Reset Processor / Update Code: Turning this peg on will update the code the processor is running, then wipe all internal memory.  
+Update Code Location: Sets the new location to get code from to the file you set using `setCodeLoc` and then does what `Reset Processor / Update Code` does.  
 Clock: Does a processer clock cycle whenever this peg's state changes  
   
   

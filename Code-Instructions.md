@@ -17,4 +17,20 @@
 * LDB {a, in, flags, pc, mem, number} ({memLocation, port}) Loads the B register with the specified value  
 * STB {a, out, mem} {memLocation, port}) Stores the B register to the specified location  
 
+# ALU Instructions (All of these change the flags)  
+* ADD {a, b, number} {a, b} Adds the value of the first operand to the second  
+* SUB {a, b, number} {a, b} Subtracts the value of the first operand from the second  
+* ADC {a, b, number} {a, b} Adds the value of the first operand  plus the carry flag to the second  
+* SUC {a, b, number} {a, b} Subtracts the value of the first operand  plus the carry flag from the second   
+* OR {a, b, number} {a, b} Does a logical OR with the 2 operands  
+* NOR {a, b, number} {a, b} Does a logical NOR with the 2 operands  
+* AND {a, b, number} {a, b} Does a logical AND with the 2 operands  
+* NAND {a, b, number} {a, b} Does a logical NAND with the 2 operands  
+* XOR {a, b, number} {a, b} Does a logical XOR with the 2 operands  
+* XNOR {a, b, number} {a, b} Does a logical XNOR with the 2 operands  
+* SHL {a, b} Shifts all the bits in the first operand left by 1 bit, lowest bit is discarded  
+* SHR {a, b} Shifts all the bits in the first operand right by 1 bit, highest bit is discarded  
+* ROL {a, b} Shifts all the bits in the first operand left by 1 bit, carry goes into the highest bit and the lowest bit goes into the carry  
+* ROR {a, b} Shifts all the bits in the first operand right by 1 bit, carry goes into the lowest bit and the highest bit goes into the carry  
+
 WIP!!!

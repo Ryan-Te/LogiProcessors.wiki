@@ -1,4 +1,4 @@
-# Welcome to the LogiProcessers wiki!  
+# Welcome to the LogiProcessors wiki!  
 This will show you how to use this mod!  
 
 # What does this mod do?  

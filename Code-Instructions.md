@@ -33,4 +33,10 @@
 * ROL {a, b} Shifts all the bits in the first operand left by 1 bit, carry goes into the highest bit and the lowest bit goes into the carry  
 * ROR {a, b} Shifts all the bits in the first operand right by 1 bit, carry goes into the lowest bit and the highest bit goes into the carry  
 
-WIP!!!
+# Jumping Instructions
+* JMP {a, b, number} Jumps to the location in the first operand  
+* JMC {a, b, number} JMP if the carry flag is on  
+* JMZ {a, b, number} JMP if the zero flag is on  
+* JMO {a, b, number} JMP if the signed overflow flag is on  
+* JMS {a, b, number} JMP if the signed zero flag is on  
+* JMN {a, b, number} JMP if the signed negative flag is on  

@@ -1,8 +1,8 @@
-# Welcome to the LogiProcessers wiki!  
+# Welcome to the LogiProcessors wiki!  
 This will show you how to use this mod!  
 
 # What does this mod do?  
-This mod adds programmable processers to The Ultimate Nerd Game AKA TUNG  
+This mod adds programmable processors to The Ultimate Nerd Game AKA TUNG  
 _What Is TUNG?_   
 TUNG is the alpha for Logic World, [Click me to go to the TUNG page](https://jimmycushnie.itch.io/tung)  
 
